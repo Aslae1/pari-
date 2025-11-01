@@ -1,0 +1,191 @@
+body {
+    background-image: url(../pic/9.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px;
+}
+
+main {
+    display: flex;
+    position: relative;
+    vertical-align: top;
+    flex-direction: row;
+    gap: 5px;
+    position: relative;
+}
+
+.container1,
+.container2 {
+
+    flex: 1;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    justify-content: center;
+    display: flex;
+}
+
+.container1 img,
+.container2 img {
+    height: 700px;
+    width: fit-content;
+    padding: 10px;
+    border: 5px solid white;
+
+}
+
+.container3 img {
+    height: 250px;
+    width: fit-content;
+
+}
+
+.container3 {
+    position: absolute;
+    margin: 460px 0px 0px 670px;
+    border: 2px solid white;
+}
+
+.section {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section img {
+    height: fit-content;
+    width: 500px;
+    margin: 5px;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.content1 {
+    background-color: pink;
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    margin-top: 20px;
+    border: 5px solid white;
+}
+
+.content2 {
+    background-color: pink;
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    border: 5px solid white;
+}
+
+.define1,
+.define2 {
+    flex-direction: column;
+    background-color: white;
+    height: 500px;
+    flex: 1;
+    width: 400px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    margin: 50px;
+    line-height: 50px;
+    font-family: "Protest Riot", sans-serif;
+    padding: 50px;
+    border: 10px double palevioletred;
+    border-radius: 10px;
+
+}
+
+.content3 {
+    background-color: rgb(242, 235, 235);
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+    flex: 1;
+}
+
+.content31 {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+
+  text-align: center;
+  padding: 10px;
+ 
+
+}
+.content32 {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+   
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+     padding: 10px;
+
+}
+.detail
+{
+    background-color: white;
+    height: fit-content;
+ 
+}
+.content31 img
+{
+    width: 250px;
+    height: fit-content;
+    border: 5px solid white;
+}
+.content32 img
+{
+    width: 350px;
+    height: fit-content;
+     border: 5px solid white;
+}
+
+.content32 {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    
+    justify-content: center;
+    align-items: center;
+
+}
+
+.section1,.section2{
+    background-color: rgb(251, 183, 227);
+    line-height: 30px;
+    padding: 10px;
+      text-align: center;
+      display: block;
+      justify-content: center;
+      height: 100px;
+      border: 3px solid white;
+     
+}
+.container31 img {
+    height: 280px;
+    width: fit-content;
+
+}
+
+.container31 {
+    position: absolute;
+    margin: 1200px 0px 0px 630px;
+    border: 5px solid rgb(255, 255, 255);
+  
+}
+.container32 img {
+    height: 300px;
+    width: fit-content;
+
+}
+
+.container32 {
+    position: absolute;
+     margin: 1400px 0px 0px 150px;
+    border: 5px solid rgb(255, 255, 255);
+    z-index: 10;
+}
